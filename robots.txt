@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://centre-pedicurie-podologie-gelos-aressy.fr/sitemap.xml
